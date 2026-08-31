@@ -1,0 +1,19 @@
+ {
+  "background_color": "#121212",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Vezlivo - Watch, Share, Live",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Vezlivo",
+  "start_url": "index.html",
+  "theme_color": "#7b2cbf",
+  "id": "index.html",
+  "icons": [
+    {
+      "src": "vezlivo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
